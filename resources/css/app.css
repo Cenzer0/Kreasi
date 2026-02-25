@@ -1,0 +1,271 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================================
+   DARK MODE — Global Overrides
+   Automatically handles dark mode for all pages
+   without needing dark: on every element.
+   ======================================== */
+
+@layer base {
+
+    /* Base body */
+    .dark body,
+    html.dark body {
+        --tw-bg-opacity: 1;
+        color-scheme: dark;
+    }
+
+    /* ---- BACKGROUNDS ---- */
+    .dark .bg-white {
+        background-color: rgb(17 24 39) !important;
+        /* gray-900 */
+    }
+
+    .dark .bg-gray-50 {
+        background-color: rgb(3 7 18) !important;
+        /* gray-950 */
+    }
+
+    .dark .bg-gray-100 {
+        background-color: rgb(17 24 39) !important;
+        /* gray-900 */
+    }
+
+    .dark .bg-gray-50\/50 {
+        background-color: rgba(17, 24, 39, 0.5) !important;
+    }
+
+    /* Colored backgrounds — soften in dark mode */
+    .dark .bg-kreasi-50 {
+        background-color: rgba(254, 90, 0, 0.1) !important;
+    }
+
+    .dark .bg-kreasi-100 {
+        background-color: rgba(254, 90, 0, 0.15) !important;
+    }
+
+    .dark .bg-green-50 {
+        background-color: rgba(34, 197, 94, 0.1) !important;
+    }
+
+    .dark .bg-green-100 {
+        background-color: rgba(34, 197, 94, 0.15) !important;
+    }
+
+    .dark .bg-yellow-50 {
+        background-color: rgba(234, 179, 8, 0.1) !important;
+    }
+
+    .dark .bg-yellow-100 {
+        background-color: rgba(234, 179, 8, 0.15) !important;
+    }
+
+    .dark .bg-red-50 {
+        background-color: rgba(239, 68, 68, 0.1) !important;
+    }
+
+    .dark .bg-red-100 {
+        background-color: rgba(239, 68, 68, 0.15) !important;
+    }
+
+    .dark .bg-blue-50 {
+        background-color: rgba(59, 130, 246, 0.1) !important;
+    }
+
+    .dark .bg-blue-100 {
+        background-color: rgba(59, 130, 246, 0.15) !important;
+    }
+
+    /* ---- TEXT COLORS ---- */
+    .dark .text-gray-900 {
+        color: rgb(243 244 246) !important;
+        /* gray-100 */
+    }
+
+    .dark .text-gray-800 {
+        color: rgb(229 231 235) !important;
+        /* gray-200 */
+    }
+
+    .dark .text-gray-700 {
+        color: rgb(209 213 219) !important;
+        /* gray-300 */
+    }
+
+    .dark .text-gray-600 {
+        color: rgb(156 163 175) !important;
+        /* gray-400 */
+    }
+
+    .dark .text-gray-500 {
+        color: rgb(156 163 175) !important;
+        /* gray-400 */
+    }
+
+    .dark .text-gray-400 {
+        color: rgb(107 114 128) !important;
+        /* gray-500 */
+    }
+
+    /* Keep colored text visible in dark mode */
+    .dark .text-green-700 {
+        color: rgb(74 222 128) !important;
+        /* green-400 */
+    }
+
+    .dark .text-green-800 {
+        color: rgb(74 222 128) !important;
+    }
+
+    .dark .text-yellow-700 {
+        color: rgb(250 204 21) !important;
+        /* yellow-400 */
+    }
+
+    .dark .text-yellow-800 {
+        color: rgb(250 204 21) !important;
+    }
+
+    .dark .text-red-700 {
+        color: rgb(248 113 113) !important;
+        /* red-400 */
+    }
+
+    .dark .text-red-800 {
+        color: rgb(248 113 113) !important;
+    }
+
+    .dark .text-blue-600 {
+        color: rgb(96 165 250) !important;
+    }
+
+    .dark .text-amber-600 {
+        color: rgb(251 191 36) !important;
+    }
+
+    /* ---- BORDERS ---- */
+    .dark .border-gray-100 {
+        border-color: rgb(55 65 81) !important;
+        /* gray-700 */
+    }
+
+    .dark .border-gray-200 {
+        border-color: rgb(55 65 81) !important;
+    }
+
+    .dark .border-gray-300 {
+        border-color: rgb(75 85 99) !important;
+        /* gray-600 */
+    }
+
+    .dark .border-kreasi-100 {
+        border-color: rgba(254, 90, 0, 0.2) !important;
+    }
+
+    .dark .border-green-200 {
+        border-color: rgba(34, 197, 94, 0.3) !important;
+    }
+
+    .dark .border-yellow-200 {
+        border-color: rgba(234, 179, 8, 0.3) !important;
+    }
+
+    .dark .border-red-200 {
+        border-color: rgba(239, 68, 68, 0.3) !important;
+    }
+
+    /* ---- FORM ELEMENTS ---- */
+    .dark input,
+    .dark textarea,
+    .dark select {
+        background-color: rgb(31 41 55) !important;
+        /* gray-800 */
+        border-color: rgb(75 85 99) !important;
+        /* gray-600 */
+        color: rgb(243 244 246) !important;
+        /* gray-100 */
+    }
+
+    .dark input::placeholder,
+    .dark textarea::placeholder {
+        color: rgb(107 114 128) !important;
+        /* gray-500 */
+    }
+
+    .dark input:focus,
+    .dark textarea:focus,
+    .dark select:focus {
+        border-color: rgb(254, 90, 0) !important;
+        --tw-ring-color: rgb(254, 90, 0) !important;
+    }
+
+    /* ---- SHADOWS ---- */
+    .dark .shadow-sm {
+        --tw-shadow-color: rgba(0, 0, 0, 0.3);
+    }
+
+    .dark .shadow-lg,
+    .dark .shadow-2xl {
+        --tw-shadow-color: rgba(0, 0, 0, 0.5);
+    }
+
+    /* ---- DIVIDERS & SEPARATORS ---- */
+    .dark .divide-gray-50> :not([hidden])~ :not([hidden]),
+    .dark .divide-gray-100> :not([hidden])~ :not([hidden]) {
+        border-color: rgb(55 65 81) !important;
+    }
+
+    .dark .border-dashed.border-gray-100,
+    .dark .border-dashed.border-gray-200 {
+        border-color: rgb(55 65 81) !important;
+    }
+
+    /* ---- HOVER STATES ---- */
+    .dark .hover\:bg-gray-50:hover {
+        background-color: rgb(31 41 55) !important;
+        /* gray-800 */
+    }
+
+    .dark .hover\:bg-gray-100:hover {
+        background-color: rgb(31 41 55) !important;
+    }
+
+    .dark .hover\:border-kreasi-400:hover {
+        border-color: rgb(255, 123, 40) !important;
+    }
+
+    /* ---- SPECIFIC COMPONENT OVERRIDES ---- */
+    /* Cards */
+    .dark .rounded-2xl.border,
+    .dark .rounded-xl.border,
+    .dark .rounded-3xl.border {
+        border-color: rgb(55 65 81) !important;
+    }
+
+    /* Page loader */
+    .dark #page-loader {
+        background-color: rgb(3 7 18) !important;
+        /* gray-950 */
+    }
+
+    /* Gray-900 bg sections (already dark) — keep as-is */
+    .dark .bg-gray-900 {
+        background-color: rgb(17 24 39) !important;
+    }
+
+    .dark .bg-gray-900 .text-white {
+        color: white !important;
+    }
+
+    /* Kreasi-colored buttons — keep vibrant */
+    .dark .bg-kreasi-500 {
+        background-color: rgb(254, 90, 0) !important;
+    }
+
+    .dark .bg-kreasi-500:hover,
+    .dark .hover\:bg-kreasi-600:hover {
+        background-color: rgb(237, 72, 0) !important;
+    }
+}
